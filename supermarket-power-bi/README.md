@@ -28,12 +28,12 @@ Three dashboards for a case-study supermarket with branches in Melbourne, Sydney
 
 One sales fact table linked to date, product, branch, customer and payment dimensions, plus an employee table.
 
-![Data model](images/model.jpg)
+![Data model](../model.jpg)
 
 ## Team dashboards
 
-![Finance dashboard](images/finance.jpg)
-![Sales dashboard](images/sales.jpg)
+![Finance dashboard](../finance.jpg)
+![Sales dashboard](../sales.jpg)
 
 **Note on margin:** in this dataset gross income equals the 5% tax, so the margin is the same on every sale. It should not be read as real profitability.
 
